@@ -7,7 +7,7 @@ body {
     text-align: center;
     color: white;
     font-weight: bold;
-    font-size: 3em;
+    font-size: 4em;
 }
 
 .all-form {
@@ -44,33 +44,39 @@ body {
 }
 
 .quote-info {
-    display:none;
+    display: block;
     margin-top: 50px;
     background-color: rgb(34, 34, 34);
     min-width: 500px;
+    max-width: 750px;
     min-height: 200px;
     padding: 20px 25px;
     border: 4px solid transparent;
     border-image: linear-gradient(45deg,
-        red,
-        rgb(130, 22, 130),
-        blue
-        ) 1;
-    box-shadow: 7px 7px 10px rgba(0, 0, 0, 0.556);   
+            red,
+            rgb(130, 22, 130),
+            blue) 1;
+    box-shadow: 7px 7px 10px rgba(0, 0, 0, 0.556);
 }
 
 .quote {
     color: white;
-    font-size: 1.3em;
+    font-size: 1.8em;
 }
 
-.author{
+.author {
+    margin-top: 15px;
+    margin-right: 15px;
     color: white;
     font-size: 2em;
     text-align: right;
 }
 
-.error-msg{
+.error-msg {
     color: white;
     font-size: 2em;
+}
+
+.hidden {
+    display: none;
 }
